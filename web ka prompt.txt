@@ -1,0 +1,128 @@
+AI tools use karke website design banana ab kaafi easy ho gaya hai. Aap simple prompt likh kar complete UI design, landing page, mobile responsive layout, animations, colors, even full code bhi generate kar sakte ho.
+
+Best AI Tools for Website Design
+1. Lovable
+
+Best for:
+
+Full modern website generate
+React + Tailwind code
+Fast UI design
+Startup style landing pages
+
+Example prompt:
+
+Create a modern responsive one-page website for an AC repair company named AM Cool.
+Use white background, dark blue typography, grey secondary colors.
+Hero section should have left side heading and right side AC service video preview.
+Add smooth animations, floating WhatsApp button, service cards, testimonials and contact section.
+Style should look premium like modern SaaS websites.
+2. Bolt.new
+
+Best for:
+
+Instant live preview
+Edit with prompts
+Full frontend generation
+
+Aap simply bol sakte ho:
+
+Make header more modern
+Change background to white
+Add rounded cards
+Make mobile responsive
+
+Ye automatically changes kar deta hai.
+
+3. v0 by Vercel
+
+Best for:
+
+Professional UI sections
+Clean React components
+Dashboard & landing pages
+
+Example:
+
+Design a premium HVAC service landing page with modern hero section and video card.
+4. Framer AI
+
+Best for:
+
+No-code website
+Beautiful animations
+Direct publish website
+Website Design Banane Ka Easy Workflow
+Step 1 — Reference Image Do
+
+Jo design pasand hai uska screenshot upload karo.
+
+Example:
+
+“Is type ka clean layout chahiye”
+“Apple jaisa minimal design”
+“Dark blue professional theme”
+Step 2 — Detailed Prompt Likho
+
+Good prompt example:
+
+Create a clean modern responsive website for AM Cool AC Services.
+
+Theme:
+- White background
+- Dark blue text
+- Grey secondary sections
+- Premium modern layout
+
+Header:
+- Transparent navbar
+- Logo left
+- Menu center
+- CTA button right
+
+Hero Section:
+- Left side large heading
+- Right side AC technician video preview
+- Call Now & WhatsApp buttons
+- Smooth fade animations
+
+Style:
+- Modern SaaS style
+- Rounded corners
+- Soft shadows
+- Minimal design
+- Mobile responsive
+Best Prompt Structure
+
+Always include:
+
+Brand Name
+Color Theme
+Layout Style
+Reference Design
+Required Sections
+Animation Style
+Mobile Responsive
+Technology (React / HTML)
+AI Se Direct Code Bhi Le Sakte Ho
+
+Prompt:
+
+Generate full React + Tailwind code for this design.
+Use responsive layout and modern animations.
+Professional Result Ke Liye Important Words
+
+Prompt me ye words use karo:
+
+modern SaaS design
+premium UI
+glassmorphism
+soft shadows
+smooth animations
+rounded corners
+responsive layout
+clean typography
+minimal interface
+professional landing page
+
+Ye words AI ko better design generate karne me help karte hain.
